@@ -1,0 +1,36 @@
+/* ==========================================================================
+   Typography scale
+   ========================================================================== */
+h1, h2, h3{
+  font-family: var(--font-display);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.08;
+}
+
+.section-eyebrow{
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--text-dim);
+  margin-bottom: 18px;
+}
+
+.section-title{
+  font-size: clamp(28px, 3.6vw, 44px);
+  color: var(--white);
+}
+
+.section-note{
+  margin-top: 14px;
+  max-width: 46ch;
+  color: var(--text-dim);
+  font-size: 15px;
+}
+
+.section-head{
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}

@@ -1,0 +1,30 @@
+/* ==========================================================================
+   Trust bar
+   ========================================================================== */
+.trustbar{
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: var(--bg-alt);
+}
+.trustbar__inner{
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 22px var(--gutter);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: var(--text-dim);
+}
+.trustbar .dot{ color: var(--accent-soft); }
+
+/* ==========================================================================
+   Trust bar — Responsive
+   ========================================================================== */
+@media (max-width: 560px){
+  .trustbar__inner{ gap: 10px; font-size: 10.5px; }
+}

@@ -1,0 +1,40 @@
+/* ==========================================================================
+   HENVIXY — Stylesheet entry point
+   Importa cada seção do site como um arquivo separado, na ordem
+   correta de cascata (tokens/reset primeiro, componentes globais
+   depois, seções da página na ordem em que aparecem, e por fim
+   os ajustes globais de responsividade).
+   ========================================================================== */
+ 
+/* Base */
+@import url("00-tokens.css");
+@import url("01-reset.css");
+@import url("02-typography.css");
+@import url("03-buttons.css");
+ 
+/* Layout / seções da página, em ordem de aparição */
+@import url("04-header.css");
+@import url("05-hero.css");
+@import url("06-trustbar.css");
+@import url("07-services.css");
+@import url("08-problem.css");
+@import url("09-statement.css");
+@import url("10-process.css");
+@import url("11-differentials.css");
+@import url("12-portfolio.css");
+@import url("13-conversion.css");
+@import url("14-orbit-divider.css");
+@import url("15-footer.css");
+ 
+/* Componentes flutuantes / utilitários */
+@import url("16-whatsapp-float.css");
+@import url("17-animations.css");
+
+/* Fundo animado global */
+@import url("19-bg-animated.css");
+
+/* Páginas internas (termos, privacidade) */
+@import url("20-legal-page.css");
+ 
+/* Ajustes globais de responsividade (por último, para sobrescrever tokens) */
+@import url("18-responsive-global.css");

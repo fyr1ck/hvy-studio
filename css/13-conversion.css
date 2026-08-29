@@ -1,0 +1,32 @@
+/* ==========================================================================
+   Conversion
+   ========================================================================== */
+.conversion{
+  position: relative;
+  padding: 170px var(--gutter);
+  text-align: center;
+  overflow: hidden;
+}
+.conversion__inner{
+  position: relative;
+  max-width: 720px;
+  margin: 0 auto;
+}
+.conversion .section-eyebrow{ display: flex; justify-content: center; }
+.conversion__title{
+  font-size: clamp(38px, 6vw, 68px);
+  color: var(--white);
+}
+.conversion__sub{
+  margin: 26px auto 44px;
+  max-width: 44ch;
+  color: var(--text-dim);
+  font-size: clamp(16px, 1.6vw, 18px);
+}
+
+/* ==========================================================================
+   Conversion — Responsive
+   ========================================================================== */
+@media (max-width: 560px){
+  .conversion{ padding: 120px 22px; }
+}

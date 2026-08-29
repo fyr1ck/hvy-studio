@@ -1,0 +1,46 @@
+/* ==========================================================================
+   Problem
+   ========================================================================== */
+.problem{
+  position: relative;
+  background: var(--bg-alt);
+  padding: 130px 0 120px;
+  overflow: hidden;
+}
+.problem__inner{
+  position: relative;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+.problem__title{
+  font-size: clamp(28px, 3.8vw, 46px);
+  color: var(--white);
+  max-width: 18ch;
+  margin-bottom: 56px;
+}
+.problem__list{
+  display: grid;
+  gap: 0;
+  max-width: 720px;
+}
+.problem__list li{
+  position: relative;
+  font-size: clamp(17px, 1.8vw, 20px);
+  color: var(--text-dim);
+  padding: 22px 0 22px 30px;
+  border-top: 1px solid var(--line);
+}
+.problem__list li::before{
+  content: '—';
+  position: absolute;
+  left: 0;
+  color: var(--accent-soft);
+}
+.problem__list li:last-child{ border-bottom: 1px solid var(--line); }
+.problem__transition{
+  margin-top: 56px;
+  font-family: var(--font-display);
+  font-size: clamp(20px, 2.2vw, 26px);
+  color: var(--white);
+}

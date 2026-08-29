@@ -1,0 +1,50 @@
+/* ==========================================================================
+   Fundo animado global — partículas brancas soltas atrás do conteúdo,
+   com paralaxe conforme o scroll (JS injeta os elementos, ver script.js).
+   ========================================================================== */
+html{
+  background: var(--bg);
+}
+body{
+  background: transparent;
+  position: relative;
+  z-index: 0;
+}
+
+.bg-field{
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+.particle-wrap{
+  position: absolute;
+  bottom: -6%;
+  left: var(--x, 50%);
+  will-change: transform;
+}
+
+.particle{
+  position: absolute;
+  width: var(--size, 3px);
+  height: var(--size, 3px);
+  border-radius: 50%;
+  background: #fff;
+  opacity: 0;
+  box-shadow: 0 0 6px 1px rgba(255,255,255,.4);
+  animation: particle-float var(--dur, 18s) linear infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+@keyframes particle-float{
+  0%{ transform: translateY(0) translateX(0); opacity: 0; }
+  8%{ opacity: var(--opacity, .55); }
+  92%{ opacity: var(--opacity, .55); }
+  100%{ transform: translateY(-115vh) translateX(var(--drift, 20px)); opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce){
+  .particle{ animation: none; opacity: .25; }
+}
