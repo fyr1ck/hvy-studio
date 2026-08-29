@@ -1,0 +1,13 @@
+/* ==========================================================================
+   Fundo global — sólido e estável (sem partículas: preferimos precisão
+   controlada a um efeito de fundo genérico e sempre em movimento).
+   ========================================================================== */
+
+html {
+    background: var(--bg);
+}
+
+body {
+    background: var(--bg);
+    position: relative;
+}

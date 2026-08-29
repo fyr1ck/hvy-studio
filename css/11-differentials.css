@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Differentials — lista numerada, assimétrica, com hover
+   ========================================================================== */
+
+.differentials {
+    position: relative;
+    background: var(--bg-alt);
+    padding: 112px 0;
+    overflow: hidden;
+}
+
+.differentials__list {
+    position: relative;
+    max-width: var(--container);
+    margin: 64px auto 0;
+    padding: 0 var(--gutter);
+}
+
+.differentials__row {
+    position: relative;
+    display: grid;
+    grid-template-columns: 56px minmax(0, 280px) 1fr;
+    align-items: baseline;
+    gap: 32px;
+    padding: 32px 0;
+    border-top: 1px solid var(--line);
+    transition: padding-left var(--dur-m) var(--ease);
+}
+
+.differentials__row:last-child {
+    border-bottom: 1px solid var(--line);
+}
+
+.differentials__row:hover {
+    padding-left: 10px;
+}
+
+.differentials__index {
+    font-family: var(--font-mono);
+    font-size: 13px;
+    color: var(--accent-soft);
+    transition: color var(--dur-m) var(--ease);
+}
+
+.differentials__row:hover .differentials__index {
+    color: var(--accent);
+}
+
+.differentials__row dt {
+    font-family: var(--font-display);
+    font-size: 19px;
+    color: var(--white);
+    font-weight: 500;
+}
+
+.differentials__row dd {
+    color: var(--text-dim);
+    font-size: 15.5px;
+    max-width: 52ch;
+}
+
+/* ==========================================================================
+   Differentials — Responsive
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+    .differentials__row {
+        grid-template-columns: 40px 1fr;
+        row-gap: 8px;
+    }
+    .differentials__row dd {
+        grid-column: 2;
+    }
+}

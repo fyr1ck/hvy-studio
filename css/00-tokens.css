@@ -1,0 +1,36 @@
+/* ==========================================================================
+   HENVIXY — Design tokens
+   ========================================================================== */
+
+:root {
+    --bg: #08090B;
+    --bg-alt: #0D0F12;
+    --surface: #12151A;
+    --line: rgba(245, 245, 245, 0.08);
+    --line-strong: rgba(245, 245, 245, 0.14);
+    --text: #F5F5F5;
+    --text-dim: #9EA3AA;
+    --white: #FFFFFF;
+    --accent: #C7CBD1;
+    --accent-soft: rgba(199, 203, 209, 0.5);
+    --accent-dim: rgba(199, 203, 209, 0.18);
+    --font-display: 'Space Grotesk', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    --font-mono: 'IBM Plex Mono', monospace;
+    --container: 1240px;
+    --gutter: clamp(24px, 6vw, 96px);
+    --ease: cubic-bezier(.16, .84, .44, 1);
+    --dur-s: .3s;
+    --dur-m: .6s;
+    --dur-l: 1s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.001ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.001ms !important;
+    }
+}

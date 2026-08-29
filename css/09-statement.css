@@ -1,0 +1,34 @@
+/* ==========================================================================
+   Statement
+   ========================================================================== */
+
+.statement {
+    padding: clamp(120px, 18vw, 210px) var(--gutter);
+    max-width: 980px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.statement__eyebrow {
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    color: var(--text-dim);
+    margin-bottom: 24px;
+}
+
+.statement__title {
+    font-size: clamp(30px, 4.6vw, 54px);
+    color: var(--white);
+}
+
+.statement__accent {
+    color: var(--accent);
+}
+
+.statement__sub {
+    margin-top: 28px;
+    max-width: 56ch;
+    color: var(--text-dim);
+    font-size: clamp(16px, 1.6vw, 18px);
+}

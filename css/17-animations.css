@@ -1,0 +1,29 @@
+/* ==========================================================================
+   Reveal-on-scroll
+   ========================================================================== */
+
+.reveal-up {
+    opacity: 0;
+    transform: translateY(22px);
+    transition: opacity .8s var(--ease), transform .8s var(--ease);
+}
+
+.reveal-up.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal-fade {
+    opacity: 0;
+    transition: opacity 1.2s var(--ease);
+}
+
+.reveal-fade.is-visible {
+    opacity: 1;
+}
+
+/* stagger for hero load (data-delay based, applied via JS class) */
+
+.reveal-up[data-delay] {
+    transition-delay: calc(var(--d, 0) * 120ms);
+}

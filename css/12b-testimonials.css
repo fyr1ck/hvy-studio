@@ -1,0 +1,155 @@
+/* ==========================================================================
+   Testimonials / Avaliações — um único depoimento real, sem simular volume
+   ========================================================================== */
+
+.testimonials {
+    position: relative;
+    padding: 112px 0;
+    overflow: hidden;
+}
+
+/* --------------------------------------------------------------------------
+   Card único, centralizado — evita a assimetria de um grid pensado
+   para múltiplos depoimentos quando só existe um real.
+   -------------------------------------------------------------------------- */
+
+.testimonial-card {
+    position: relative;
+    max-width: 720px;
+    width: calc(100% - var(--gutter) * 2);
+    margin: 64px auto 0;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    border-radius: 4px;
+    padding: 52px 56px;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    transition: border-color var(--dur-m) var(--ease);
+}
+
+.testimonial-card:hover {
+    border-color: var(--line-strong);
+}
+
+.testimonial-card__stars {
+    font-size: 13px;
+    letter-spacing: 3px;
+    color: var(--accent);
+    line-height: 1;
+}
+
+.testimonial-card__quote {
+    font-family: var(--font-display);
+    font-size: clamp(19px, 2vw, 25px);
+    font-weight: 500;
+    line-height: 1.45;
+    letter-spacing: -0.01em;
+    color: var(--white);
+}
+
+.testimonial-card__quote p::before,
+.testimonial-card__quote p::after {
+    content: '"';
+    color: var(--text-dim);
+}
+
+.testimonial-card__meta {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    padding-top: 18px;
+    border-top: 1px solid var(--line);
+}
+
+.testimonial-card__name {
+    font-family: var(--font-display);
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--white);
+}
+
+.testimonial-card__role {
+    font-size: 13px;
+    color: var(--text-dim);
+}
+
+.testimonial-card__link {
+    align-self: flex-start;
+    margin-top: -6px;
+    font-family: var(--font-mono);
+    font-size: 12px;
+    letter-spacing: 0.06em;
+    color: var(--text-dim);
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: color var(--dur-s) var(--ease);
+}
+
+.testimonial-card__link span {
+    transition: transform var(--dur-s) var(--ease);
+}
+
+.testimonial-card__link:hover {
+    color: var(--white);
+}
+
+.testimonial-card__link:hover span {
+    transform: translateX(3px);
+}
+
+/* --------------------------------------------------------------------------
+   Mini CTA de encerramento da seção
+   -------------------------------------------------------------------------- */
+
+.testimonials__cta {
+    max-width: var(--container);
+    margin: 88px auto 0;
+    padding: 56px var(--gutter) 0;
+    border-top: 1px solid var(--line);
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+}
+
+.testimonials__cta-text {
+    max-width: 46ch;
+}
+
+.testimonials__cta-title {
+    font-family: var(--font-display);
+    font-size: clamp(20px, 2vw, 26px);
+    color: var(--white);
+    margin-bottom: 8px;
+}
+
+.testimonials__cta-sub {
+    font-size: 14.5px;
+    color: var(--text-dim);
+}
+
+.testimonials__cta .btn {
+    flex-shrink: 0;
+}
+
+/* ==========================================================================
+   Testimonials — Responsive
+   ========================================================================== */
+
+@media (max-width: 560px) {
+    .testimonials {
+        padding: 100px 0;
+    }
+    .testimonial-card {
+        padding: 34px 26px;
+    }
+    .testimonials__cta {
+        flex-direction: column;
+        align-items: flex-start;
+        margin-top: 72px;
+        padding-top: 44px;
+    }
+}
