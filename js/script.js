@@ -10,12 +10,18 @@
   var WHATSAPP_LINK = 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(WHATSAPP_MESSAGE);
 
   document.querySelectorAll('[data-wa]').forEach(function (el) {
-    el.setAttribute('href', WHATSAPP_LINK);
+    // Permite uma mensagem personalizada por botão via data-wa-msg,
+    // mantendo a mensagem padrão para todos os demais botões (data-wa).
+    var customMsg = el.getAttribute('data-wa-msg');
+    var link = customMsg
+      ? 'https://wa.me/' + WHATSAPP_NUMBER + '?text=' + encodeURIComponent(customMsg)
+      : WHATSAPP_LINK;
+    el.setAttribute('href', link);
     el.setAttribute('target', '_blank');
     el.setAttribute('rel', 'noopener');
     el.addEventListener('click', function (e) {
       e.preventDefault();
-      window.open(WHATSAPP_LINK, '_blank');
+      window.open(link, '_blank');
     });
   });
 
